@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0a1210">
+<title>BABKI — Privacy Policy</title>
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{
+margin:0;
+background:radial-gradient(ellipse at top,#193c30,transparent 550px),#0a1210;
+color:#f4f8f6;
+font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+}
+main{max-width:780px;margin:auto;padding:45px 20px}
+header{text-align:center;margin-bottom:32px}
+.logo{font-size:48px;font-weight:900;letter-spacing:-3px;color:#54deb3}
+.tag{font-size:11px;letter-spacing:3px;color:#9aafa6}
+nav{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:25px 0}
+button{
+background:#15221e;color:#f4f8f6;border:1px solid #294239;
+border-radius:12px;padding:12px 18px;font:inherit;cursor:pointer
+}
+button.active{background:#25483a;border-color:#54deb3;color:#54deb3}
+h1{font-size:clamp(25px,5vw,34px);letter-spacing:-1px}
+h2{font-size:18px;margin:0 0 12px;color:#54deb3}
+p{color:#c0cec8;line-height:1.8;margin:0}
+article{background:#15221e;border:1px solid #294239;border-radius:18px;padding:22px;margin:14px 0}
+a{color:#54deb3;overflow-wrap:anywhere}
+footer{text-align:center;color:#9aafa6;font-size:13px;margin:35px 0}
+.notice{font-size:13px;color:#d8c18b;margin:16px 0}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="logo">BABKI</div>
+<div class="tag">PRIVACY & SECURITY</div>
+</header>
+<nav id="languages"></nav>
+<h1 id="title"></h1>
+<p class="notice" id="notice"></p>
+<section id="content"></section>
+<article>
+<a href="https://www.exchangerate-api.com/">ExchangeRate-API</a>
+</article>
+<article>
+<a href="mailto:helpme.babki@proton.me">helpme.babki@proton.me</a>
+</article>
+<footer>
+<a id="support" href="../support/"></a>
+<br><br>BABKI © 2026 · 94DEV
+</footer>
+</main>
+<script>
+const data={"en": {"name": "English", "title": "Privacy Policy", "support": "Support Center", "sections": [["About BABKI", "BABKI is a personal finance application designed to help users manage earnings, expenses, working hours, savings and budgets."], ["Financial data", "BABKI is designed to store financial records locally on your device. These records may include salary, working hours, overtime, expenses, additional income, savings goals, available money and application preferences."], ["Widgets", "BABKI uses shared application storage to display information in its widgets. Information displayed on your screen may be visible to other people who have access to your device."], ["Exchange rates", "BABKI uses ExchangeRate-API to obtain currency exchange rates. Standard connection information, including your IP address, may be received by this external provider."], ["Backups and exports", "BABKI supports backups, data export and import. Exported files may contain personal financial information and are not encrypted by BABKI. Store these files securely."], ["Data deletion", "You can manage your financial records within BABKI. Removing the application may remove local application data. Exported files and operating-system backups may remain separately."], ["Advertising and analytics", "Future versions of BABKI may include advertising and analytics services. Before introducing these services, this Privacy Policy will be updated to describe the providers, data processing practices, purposes and available privacy choices. Where required by applicable law, user consent will be requested."], ["Support requests", "If you contact BABKI support, your email address and the information you voluntarily provide may be processed to respond to your request. Please do not send passwords, banking credentials or sensitive financial documents."], ["Contact", "For privacy questions, contact BABKI support at helpme.babki@proton.me."]]}, "ru": {"name": "Русский", "title": "Политика конфиденциальности", "support": "Центр поддержки", "sections": [["О приложении BABKI", "BABKI — приложение для управления личными финансами, заработком, расходами, рабочим временем, накоплениями и бюджетом."], ["Финансовые данные", "BABKI предназначено для локального хранения финансовых записей на вашем устройстве. Они могут включать зарплату, рабочие часы, переработки, расходы, дополнительные доходы, накопления, доступные средства и настройки."], ["Виджеты", "BABKI использует общее хранилище приложения для отображения информации в виджетах. Данные на экране могут быть видны другим людям, имеющим доступ к устройству."], ["Курсы валют", "BABKI использует ExchangeRate-API для получения курсов валют. Внешний поставщик может получать стандартные сетевые сведения, включая IP-адрес."], ["Резервные копии", "BABKI поддерживает резервное копирование, экспорт и импорт данных. Экспортированные файлы могут содержать финансовую информацию и не шифруются самим BABKI. Храните их в безопасном месте."], ["Удаление данных", "Вы можете управлять финансовыми записями внутри BABKI. Удаление приложения может удалить локальные данные. Экспортированные файлы и резервные копии операционной системы могут сохраниться отдельно."], ["Реклама и аналитика", "В будущих версиях BABKI могут появиться реклама и аналитические сервисы. Перед их подключением данная политика конфиденциальности будет обновлена с указанием поставщиков услуг, способов и целей обработки данных, а также доступных настроек конфиденциальности. В случаях, предусмотренных законодательством, будет запрашиваться согласие пользователя."], ["Обращения в поддержку", "При обращении в поддержку ваш электронный адрес и добровольно предоставленная информация могут обрабатываться для ответа на запрос. Не отправляйте пароли, банковские реквизиты и конфиденциальные финансовые документы."], ["Контакты", "По вопросам конфиденциальности обращайтесь на helpme.babki@proton.me."]]}, "ko": {"name": "한국어", "title": "개인정보 처리방침", "support": "고객 지원", "sections": [["BABKI 소개", "BABKI는 수입, 지출, 근무 시간, 저축 및 예산을 관리하는 개인 금융 애플리케이션입니다."], ["금융 데이터", "BABKI는 금융 기록을 사용자의 기기에 로컬로 저장하도록 설계되었습니다. 급여, 근무 시간, 초과 근무, 지출, 추가 수입, 저축 목표, 사용 가능한 금액 및 설정이 포함될 수 있습니다."], ["위젯", "BABKI는 위젯에 정보를 표시하기 위해 앱의 공유 저장 공간을 사용합니다. 기기에 접근할 수 있는 다른 사람이 화면의 정보를 볼 수 있습니다."], ["환율 정보", "BABKI는 환율 정보를 얻기 위해 ExchangeRate-API를 사용합니다. 외부 서비스 제공자는 IP 주소 등 일반적인 네트워크 연결 정보를 받을 수 있습니다."], ["백업 및 내보내기", "BABKI는 백업, 데이터 내보내기 및 가져오기를 지원합니다. 내보낸 파일에는 개인 금융 정보가 포함될 수 있으며 BABKI 자체에서 암호화하지 않습니다. 안전한 곳에 보관하세요."], ["데이터 삭제", "앱에서 금융 기록을 관리할 수 있습니다. 앱을 삭제하면 로컬 데이터가 삭제될 수 있습니다. 내보낸 파일과 운영체제 백업은 별도로 남아 있을 수 있습니다."], ["광고 및 분석", "향후 BABKI 버전에는 광고 및 분석 서비스가 포함될 수 있습니다. 해당 서비스를 도입하기 전에 서비스 제공자, 데이터 처리 방식과 목적 및 개인정보 보호 설정을 명시하도록 본 개인정보 처리방침을 업데이트합니다. 관련 법률에 따라 필요한 경우 사용자의 동의를 요청합니다."], ["고객 지원", "고객 지원에 문의할 경우 답변을 위해 이메일 주소와 자발적으로 제공한 정보가 처리될 수 있습니다. 비밀번호, 은행 인증 정보 또는 민감한 금융 문서를 보내지 마세요."], ["문의", "개인정보 관련 문의: helpme.babki@proton.me"]]}};
+const notices={
+en:"Draft — pending final privacy review.",
+ru:"Черновик — ожидает окончательной проверки.",
+ko:"초안 — 최종 개인정보 검토 중입니다."
+};
+function show(code){
+const d=data[code]||data.en;
+document.documentElement.lang=code;
+document.getElementById("title").textContent=d.title;
+document.getElementById("notice").textContent=notices[code];
+document.getElementById("support").textContent=d.support;
+const content=document.getElementById("content");
+content.replaceChildren();
+d.sections.forEach(([title,body],i)=>{
+const article=document.createElement("article");
+const h=document.createElement("h2");
+h.textContent=(i+1)+". "+title;
+const p=document.createElement("p");
+p.textContent=body;
+article.append(h,p);
+content.append(article);
+});
+const nav=document.getElementById("languages");
+nav.replaceChildren();
+Object.entries(data).forEach(([key,value])=>{
+const button=document.createElement("button");
+button.textContent=value.name;
+button.className=key===code?"active":"";
+button.onclick=()=>show(key);
+nav.append(button);
+});
+}
+let language="en";
+try{
+const saved=localStorage.getItem("babkiLanguage");
+if(data[saved])language=saved;
+}catch(e){}
+show(language);
+</script>
+</body>
+</html>
