@@ -430,6 +430,214 @@ footer a:hover{color:var(--accent)}
     .reveal{opacity:1;transform:none}
 }
 </style>
+
+<style>
+/* BABKI-SUPPORT-V1 */
+.babki-support-main {
+    display:flex;
+    justify-content:center;
+    width:100%;
+    margin:22px 0 26px;
+}
+.babki-support-button {
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:14px;
+    width:min(100%,340px);
+    min-height:64px;
+    padding:18px 28px;
+    border:1px solid #b8e6d1;
+    border-radius:18px;
+    background:#b8e6d1;
+    color:#10231c;
+    font-size:18px;
+    font-weight:800;
+    letter-spacing:2px;
+    cursor:pointer;
+    box-shadow:0 0 32px #b8e6d133;
+    transition:transform .2s,box-shadow .2s;
+}
+.babki-support-button:hover {
+    transform:translateY(-3px);
+    box-shadow:0 0 42px #b8e6d166;
+}
+#babki-support-dialog {
+    width:min(540px,calc(100% - 28px));
+    max-height:90dvh;
+    overflow:auto;
+    padding:28px;
+    border:1px solid #344a45;
+    border-radius:28px;
+    background:#101b22;
+    color:#f1f5f7;
+    box-shadow:0 30px 100px #0009;
+    box-sizing:border-box;
+}
+#babki-support-dialog::backdrop {
+    background:#000b;
+    backdrop-filter:blur(12px);
+}
+#babki-support-dialog * {
+    box-sizing:border-box;
+}
+.bs-top {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:12px;
+}
+.bs-brand {
+    font-size:28px;
+    font-weight:900;
+    color:#b8e6d1;
+}
+.bs-close,.bs-lang {
+    border:1px solid #344a45;
+    background:transparent;
+    color:#b8e6d1;
+    border-radius:10px;
+    padding:10px;
+    cursor:pointer;
+}
+.bs-languages {
+    display:flex;
+    gap:6px;
+    margin:20px 0;
+}
+.bs-lang.active {
+    background:#b8e6d1;
+    color:#10231c;
+}
+#babki-support-dialog h2 {
+    color:#f1f5f7;
+    font-size:28px;
+    line-height:1.2;
+    margin:20px 0 12px;
+}
+#babki-support-dialog p {
+    color:#a6b5be;
+    font-size:14px;
+    line-height:1.6;
+}
+#babki-support-dialog textarea,
+#babki-support-dialog input[type=email] {
+    width:100%;
+    padding:16px;
+    margin:12px 0;
+    border:1px solid #344a45;
+    border-radius:14px;
+    background:#0b131a;
+    color:white;
+    font:inherit;
+}
+#babki-support-dialog textarea {
+    min-height:160px;
+    resize:vertical;
+}
+.bs-reply {
+    display:flex;
+    align-items:center;
+    gap:10px;
+    padding:12px 0;
+    cursor:pointer;
+}
+.bs-reply input {
+    accent-color:#b8e6d1;
+    width:19px;
+    height:19px;
+}
+.bs-submit {
+    width:100%;
+    padding:18px;
+    margin-top:14px;
+    border:0;
+    border-radius:14px;
+    background:#b8e6d1;
+    color:#10231c;
+    font-weight:800;
+    font-size:16px;
+    cursor:pointer;
+}
+.bs-submit:disabled {
+    opacity:.5;
+    cursor:wait;
+}
+#babki-support-dialog [hidden] {
+    display:none!important;
+}
+#bs-success {
+    text-align:center;
+    padding:24px 0;
+}
+.bs-check {
+    font-size:56px;
+    color:#b8e6d1;
+}
+@media(prefers-reduced-motion:reduce) {
+    .babki-support-button {transition:none}
+}
+</style>
+
+
+<style>
+/* BABKI-WEBSITE-LANGUAGE-V1 */
+.site-languages {
+    display:flex;
+    align-items:center;
+    gap:4px;
+    flex-shrink:0;
+}
+.site-languages button {
+    font:inherit;
+    font-size:11px;
+    font-weight:750;
+    color:var(--muted);
+    background:#14221b;
+    border:1px solid var(--border);
+    border-radius:9px;
+    padding:9px 11px;
+    cursor:pointer;
+    transition:background .2s,color .2s;
+}
+.site-languages button.active {
+    background:var(--accent);
+    color:#080e0c;
+    border-color:var(--accent);
+}
+.site-languages button:focus-visible {
+    outline:2px solid white;
+    outline-offset:3px;
+}
+.phone-nav {
+    flex-wrap:wrap;
+    gap:8px;
+}
+.babki-support-button {
+    letter-spacing:1px;
+}
+@media(max-width:650px) {
+    .nav-inner {
+        flex-wrap:wrap;
+        justify-content:space-between;
+        gap:12px;
+    }
+    .nav-inner .links {
+        order:3;
+        width:100%;
+        justify-content:center;
+        flex-wrap:wrap;
+    }
+}
+@media(max-width:380px) {
+    .babki-support-button {
+        font-size:15px;
+        gap:10px;
+        padding:16px;
+    }
+}
+</style>
+
 </head>
 
 <body>
@@ -437,7 +645,14 @@ footer a:hover{color:var(--accent)}
 <nav>
 <div class="nav-inner">
     <a class="brand" href="./">BABKI</a>
-    <div class="links">
+    
+<div class="site-languages" aria-label="Language">
+    <button type="button" data-site-lang="en">EN</button>
+    <button type="button" data-site-lang="ru">RU</button>
+    <button type="button" data-site-lang="ko">KR</button>
+</div>
+
+<div class="links">
         <a href="#features">Features</a>
         <a href="./support/">Support</a>
         <a href="./privacy/">Privacy</a>
@@ -448,6 +663,24 @@ footer a:hover{color:var(--accent)}
 <header class="hero">
     <div class="eyebrow">Personal finance</div>
     <h1>BABKI</h1>
+
+<div class="babki-support-main">
+    <button type="button"
+        class="babki-support-button"
+        id="bs-open">
+        <svg width="26" height="26" viewBox="0 0 24 24"
+            fill="none" stroke="currentColor"
+            stroke-width="1.8" aria-hidden="true">
+            <path d="M3 14v-3a9 9 0 0 1 18 0v3"/>
+            <rect x="3" y="11" width="4" height="7" rx="2"/>
+            <rect x="17" y="11" width="4" height="7" rx="2"/>
+            <path d="M19 18c0 3-3 3-7 3"/>
+        </svg>
+        SUPPORT
+        <span aria-hidden="true">→</span>
+    </button>
+</div>
+
     <h2>A new way to manage your money.</h2>
     <p>
         Understand your earnings. Organize your expenses.
@@ -677,6 +910,330 @@ if("IntersectionObserver" in window &&
         observer.observe(element);
     });
 }
+</script>
+
+
+<dialog id="babki-support-dialog">
+    <div class="bs-top">
+        <div class="bs-brand">BABKI</div>
+        <button type="button" id="bs-close"
+            class="bs-close" aria-label="Close">✕</button>
+    </div>
+
+    <div class="bs-languages">
+        <button class="bs-lang" data-bs-lang="en">EN</button>
+        <button class="bs-lang" data-bs-lang="ru">RU</button>
+        <button class="bs-lang" data-bs-lang="ko">KR</button>
+    </div>
+
+    <form id="bs-form"
+        action="https://formspree.io/f/xbgypawd"
+        method="POST">
+
+        <h2 data-bs="title"></h2>
+        <p data-bs="intro"></p>
+
+        <textarea name="message" id="bs-message"
+            required maxlength="5000"
+            aria-label="Message"></textarea>
+
+        <label class="bs-reply">
+            <input type="checkbox" id="bs-reply">
+            <span data-bs="reply"></span>
+        </label>
+
+        <div id="bs-email-box" hidden>
+            <input type="email" name="email"
+                id="bs-email"
+                placeholder="you@example.com"
+                aria-label="Email" disabled>
+            <p data-bs="emailHint"></p>
+        </div>
+
+        <p data-bs="privacy"></p>
+
+        <input type="hidden" name="source"
+            value="BABKI official website">
+        <input type="hidden" name="reply_requested"
+            id="bs-reply-value" value="No">
+        <input type="hidden" name="language"
+            id="bs-language">
+        <input type="text" name="_gotcha"
+            style="display:none"
+            tabindex="-1" autocomplete="off">
+
+        <button class="bs-submit" id="bs-send"
+            type="submit" data-bs="send"></button>
+
+        <p id="bs-error" role="alert" hidden></p>
+    </form>
+
+    <div id="bs-success" role="status" hidden>
+        <div class="bs-check">✓</div>
+        <h2 data-bs="thanks"></h2>
+        <p data-bs="received"></p>
+        <button class="bs-submit" type="button"
+            id="bs-again" data-bs="again"></button>
+    </div>
+</dialog>
+
+<script>
+(() => {
+const T = {
+ en:{
+  title:"How can we help?",
+  intro:"Ask a question, report a bug or share an idea. No account required.",
+  placeholder:"Write your message here...",
+  reply:"I would like to receive a reply",
+  emailHint:"Enter your email so we can reply to you.",
+  privacy:"Email is optional unless you request a reply. Messages are processed by Formspree. Please do not include sensitive financial information or passwords.",
+  send:"Send message",
+  sending:"Sending...",
+  thanks:"Thank you!",
+  received:"Your message has been submitted successfully.",
+  again:"Send another message",
+  error:"Unable to send. Please try again."
+ },
+ ru:{
+  title:"Чем мы можем помочь?",
+  intro:"Задайте вопрос, сообщите об ошибке или предложите идею. Регистрация не нужна.",
+  placeholder:"Напишите ваше сообщение...",
+  reply:"Я хочу получить ответ",
+  emailHint:"Укажите электронную почту, чтобы мы могли вам ответить.",
+  privacy:"Почта нужна только для ответа. Сообщения обрабатываются Formspree. Не указывайте пароли и конфиденциальные финансовые данные.",
+  send:"Отправить сообщение",
+  sending:"Отправляем...",
+  thanks:"Спасибо!",
+  received:"Ваше сообщение успешно отправлено.",
+  again:"Написать ещё",
+  error:"Не удалось отправить. Попробуйте ещё раз."
+ },
+ ko:{
+  title:"무엇을 도와드릴까요?",
+  intro:"질문, 오류 신고 또는 새로운 아이디어를 보내 주세요. 회원가입은 필요하지 않습니다.",
+  placeholder:"메시지를 입력해 주세요...",
+  reply:"답변을 받고 싶습니다",
+  emailHint:"답변을 받으실 이메일 주소를 입력해 주세요.",
+  privacy:"답변을 요청할 때만 이메일이 필요합니다. 메시지는 Formspree를 통해 처리됩니다. 비밀번호나 민감한 금융 정보는 입력하지 마세요.",
+  send:"메시지 보내기",
+  sending:"전송 중...",
+  thanks:"감사합니다!",
+  received:"메시지가 성공적으로 전송되었습니다.",
+  again:"다른 메시지 보내기",
+  error:"전송하지 못했습니다. 다시 시도해 주세요."
+ }
+};
+
+const get=id=>document.getElementById(id);
+const dialog=get("babki-support-dialog");
+const form=get("bs-form");
+const reply=get("bs-reply");
+const email=get("bs-email");
+const send=get("bs-send");
+const error=get("bs-error");
+
+let lang=document.documentElement.lang.slice(0,2);
+
+if(!T[lang]) lang="en";
+let busy=false;
+
+function language(value){
+ lang=value;
+ dialog.lang=lang;
+ get("bs-language").value=lang;
+ dialog.querySelectorAll("[data-bs]").forEach(el=>{
+   el.textContent=T[lang][el.dataset.bs];
+ });
+ dialog.querySelectorAll("[data-bs-lang]").forEach(el=>{
+   el.classList.toggle("active",el.dataset.bsLang===lang);
+   el.setAttribute("aria-pressed",el.dataset.bsLang===lang);
+ });
+ get("bs-message").placeholder=T[lang].placeholder;
+ if(busy) send.textContent=T[lang].sending;
+ if(!error.hidden) error.textContent=T[lang].error;
+}
+
+function updateReply(){
+ get("bs-email-box").hidden=!reply.checked;
+ email.disabled=!reply.checked;
+ email.required=reply.checked;
+ get("bs-reply-value").value=reply.checked?"Yes":"No";
+ if(!reply.checked) email.value="";
+}
+
+
+get("bs-open").onclick=()=>{
+ language(document.documentElement.lang);
+ dialog.showModal();
+};
+window.addEventListener("babki-language-change",event=>{
+ language(event.detail);
+});
+
+get("bs-close").onclick=()=>dialog.close();
+
+dialog.querySelectorAll("[data-bs-lang]").forEach(el=>{
+ 
+el.onclick=()=>{
+ if(window.BABKISetLanguage){
+   window.BABKISetLanguage(el.dataset.bsLang);
+ }else{
+   language(el.dataset.bsLang);
+ }
+};
+
+});
+
+reply.onchange=updateReply;
+
+form.addEventListener("submit",async event=>{
+ event.preventDefault();
+ if(busy)return;
+ busy=true;
+ send.disabled=true;
+ send.textContent=T[lang].sending;
+ error.hidden=true;
+
+ try {
+   const data=new FormData(form);
+   const response=await fetch(form.action,{
+     method:"POST",
+     body:data,
+     headers:{"Accept":"application/json"}
+   });
+   if(!response.ok)throw new Error("Failed");
+   form.reset();
+   updateReply();
+   form.hidden=true;
+   get("bs-success").hidden=false;
+ } catch(e) {
+   error.textContent=T[lang].error;
+   error.hidden=false;
+ } finally {
+   busy=false;
+   send.disabled=false;
+   language(lang);
+ }
+});
+
+get("bs-again").onclick=()=>{
+ get("bs-success").hidden=true;
+ form.hidden=false;
+ language(lang);
+ get("bs-message").focus();
+};
+
+language(lang);
+updateReply();
+})();
+</script>
+
+
+<script>
+(() => {
+const D = {"Features": {"en": "Features", "ru": "Возможности", "ko": "주요 기능"}, "Support": {"en": "Support", "ru": "Поддержка", "ko": "고객 지원"}, "Privacy": {"en": "Privacy", "ru": "Конфиденциальность", "ko": "개인정보 보호"}, "Personal finance": {"en": "Personal finance", "ru": "Личные финансы", "ko": "개인 금융 관리"}, "SUPPORT": {"en": "SUPPORT", "ru": "ПОДДЕРЖКА", "ko": "고객 지원"}, "A new way to manage your money.": {"en": "A new way to manage your money.", "ru": "Новый способ управлять своими деньгами.", "ko": "돈을 관리하는 새로운 방법."}, "Understand your earnings. Organize your expenses. Plan your budget and work toward your goals. Everything in one place.": {"en": "Understand your earnings. Organize your expenses. Plan your budget and work toward your goals. Everything in one place.", "ru": "Контролируйте заработок. Управляйте расходами. Планируйте бюджет и достигайте своих целей. Всё в одном месте.", "ko": "수입을 파악하고 지출을 관리하세요. 예산을 계획하고 목표를 이루세요. 모든 것을 한곳에서."}, "Coming to the App Store": {"en": "Coming to the App Store and Google Play", "ru": "Скоро в App Store и Google Play", "ko": "App Store 및 Google Play 출시 예정"}, "Earned this month": {"en": "Earned this month", "ru": "Заработано за месяц", "ko": "이번 달 수입"}, "Budget until payday": {"en": "Budget until payday", "ru": "Бюджет до зарплаты", "ko": "급여일까지 예산"}, "Daily budget": {"en": "Daily budget", "ru": "Ежедневный бюджет", "ko": "일일 예산"}, "Savings goal": {"en": "Savings goal", "ru": "Цель накоплений", "ko": "저축 목표"}, "Home": {"en": "Home", "ru": "Главная", "ko": "홈"}, "Calendar": {"en": "Calendar", "ru": "Календарь", "ko": "캘린더"}, "Expenses": {"en": "Expenses", "ru": "Расходы", "ko": "지출"}, "Settings": {"en": "Settings", "ru": "Настройки", "ko": "설정"}, "Illustrative interface · Example data": {"en": "Illustrative interface · Example data", "ru": "Пример интерфейса · Демонстрационные данные", "ko": "예시 화면 · 샘플 데이터"}, "Languages": {"en": "Languages", "ru": "Языков", "ko": "지원 언어"}, "Themes": {"en": "Themes", "ru": "Тем оформления", "ko": "테마"}, "Finance app": {"en": "Finance app", "ru": "Приложение", "ko": "금융 앱"}, "Everything you need": {"en": "Everything you need", "ru": "Всё необходимое", "ko": "필요한 모든 기능"}, "Make sense of your money.": {"en": "Make sense of your money.", "ru": "Понимайте свои финансы.", "ko": "내 돈의 흐름을 한눈에."}, "Practical tools for your everyday financial life.": {"en": "Practical tools for your everyday financial life.", "ru": "Практичные инструменты для управления финансами каждый день.", "ko": "일상적인 금융 관리를 위한 실용적인 도구."}, "Work calendar": {"en": "Work calendar", "ru": "Рабочий календарь", "ko": "근무 캘린더"}, "Track working days, working hours and overtime.": {"en": "Track working days, working hours and overtime.", "ru": "Учитывайте рабочие дни, часы и переработки.", "ko": "근무일, 근무 시간 및 초과 근무를 기록하세요."}, "Salary tracking": {"en": "Salary tracking", "ru": "Учёт зарплаты", "ko": "급여 관리"}, "Manage daily, hourly and monthly earnings.": {"en": "Manage daily, hourly and monthly earnings.", "ru": "Управляйте дневным, почасовым и месячным заработком.", "ko": "일급, 시급 및 월급을 관리하세요."}, "Payday budget": {"en": "Payday budget", "ru": "Бюджет до зарплаты", "ko": "급여일까지 예산 관리"}, "Understand how much money is available until your next payday.": {"en": "Understand how much money is available until your next payday.", "ru": "Узнайте, сколько денег доступно до следующей зарплаты.", "ko": "다음 급여일까지 사용할 수 있는 금액을 확인하세요."}, "Organize everyday spending and recurring expenses.": {"en": "Organize everyday spending and recurring expenses.", "ru": "Управляйте ежедневными и регулярными расходами.", "ko": "일상 지출과 정기 지출을 관리하세요."}, "Savings goals": {"en": "Savings goals", "ru": "Цели накоплений", "ko": "저축 목표"}, "Set financial goals and follow your progress.": {"en": "Set financial goals and follow your progress.", "ru": "Ставьте финансовые цели и следите за прогрессом.", "ko": "재정 목표를 설정하고 진행 상황을 확인하세요."}, "Multiple currencies": {"en": "Multiple currencies", "ru": "Разные валюты", "ko": "다양한 통화"}, "Manage your finances using supported currencies.": {"en": "Manage your finances using supported currencies.", "ru": "Управляйте финансами в поддерживаемых валютах.", "ko": "지원되는 다양한 통화로 재정을 관리하세요."}, "Widgets": {"en": "Widgets", "ru": "Виджеты", "ko": "위젯"}, "Access useful financial information from your Home Screen.": {"en": "Access useful financial information from your Home Screen.", "ru": "Получайте финансовую информацию прямо с главного экрана.", "ko": "홈 화면에서 유용한 금융 정보를 확인하세요."}, "Backups": {"en": "Backups", "ru": "Резервные копии", "ko": "백업"}, "Export and restore your financial records.": {"en": "Export and restore your financial records.", "ru": "Экспортируйте и восстанавливайте финансовые записи.", "ko": "금융 기록을 내보내고 복원하세요."}, "Daily inspiration": {"en": "Daily inspiration", "ru": "Вдохновение каждый день", "ko": "매일의 영감"}, "Discover quotes about money, discipline and personal growth.": {"en": "Discover quotes about money, discipline and personal growth.", "ru": "Открывайте цитаты о деньгах, дисциплине и личностном росте.", "ko": "돈, 자기 관리, 성장에 관한 명언을 만나보세요."}, "Make it yours": {"en": "Make it yours", "ru": "Сделайте его своим", "ko": "나만의 스타일"}, "Your finances. Your style.": {"en": "Your finances. Your style.", "ru": "Ваши финансы. Ваш стиль.", "ko": "나의 금융 생활, 나만의 스타일."}, "Nine different themes to personalize your experience.": {"en": "Nine different themes to personalize your experience.", "ru": "Девять тем для персонализации приложения.", "ko": "나만의 경험을 위한 아홉 가지 테마."}, "Original": {"en": "Original", "ru": "Оригинальная", "ko": "오리지널"}, "Ocean": {"en": "Ocean", "ru": "Океан", "ko": "오션"}, "Amethyst": {"en": "Amethyst", "ru": "Аметист", "ko": "아메시스트"}, "Amber": {"en": "Amber", "ru": "Янтарь", "ko": "앰버"}, "Ruby": {"en": "Ruby", "ru": "Рубин", "ko": "루비"}, "Silver": {"en": "Silver", "ru": "Серебро", "ko": "실버"}, "Japan": {"en": "Japan", "ru": "Япония", "ko": "재팬"}, "Pixel": {"en": "Pixel", "ru": "Пиксель", "ko": "픽셀"}, "Christmas": {"en": "Christmas", "ru": "Рождество", "ko": "크리스마스"}, "Made for more people": {"en": "Made for more people", "ru": "Создано для людей", "ko": "더 많은 사람들을 위해"}, "Money speaks your language.": {"en": "Money speaks your language.", "ru": "Деньги говорят на вашем языке.", "ko": "돈은 당신의 언어로 이야기합니다."}, "BABKI supports eleven languages.": {"en": "BABKI supports eleven languages.", "ru": "BABKI поддерживает одиннадцать языков.", "ko": "BABKI는 11개 언어를 지원합니다."}, "Personal finance, made personal.": {"en": "Personal finance, made personal.", "ru": "Личные финансы по вашим правилам.", "ko": "나에게 맞춘 개인 금융 관리."}, "Support Center": {"en": "Support Center", "ru": "Центр поддержки", "ko": "고객 지원 센터"}, "Privacy Policy": {"en": "Privacy Policy", "ru": "Политика конфиденциальности", "ko": "개인정보 처리방침"}, "Contact": {"en": "Contact", "ru": "Связаться с нами", "ko": "문의하기"}};
+const supported=["en","ru","ko"];
+const key="babki.website.language";
+
+const titles={
+ en:"BABKI — A new way to manage your money",
+ ru:"BABKI — Новый способ управлять деньгами",
+ ko:"BABKI — 돈을 관리하는 새로운 방법"
+};
+
+const descriptions={
+ en:"BABKI — manage your earnings, expenses, working hours, savings and everyday budget.",
+ ru:"BABKI — учёт заработка, расходов, рабочих часов, накоплений и ежедневного бюджета.",
+ ko:"BABKI — 수입, 지출, 근무 시간, 저축 및 일일 예산 관리."
+};
+
+const normalize=text=>text.trim().replace(/\s+/g," ");
+const nodes=[];
+
+const walker=document.createTreeWalker(
+ document.body,NodeFilter.SHOW_TEXT
+);
+
+while(walker.nextNode()){
+ const node=walker.currentNode;
+ const parent=node.parentElement;
+ if(!parent || parent.closest(
+   "script,style,dialog,.site-languages"
+ ))continue;
+
+ const original=normalize(node.nodeValue);
+
+ if(Object.prototype.hasOwnProperty.call(D,original)){
+   nodes.push({node,original});
+ }
+}
+
+const finalHeading=document.querySelector(".final h2");
+
+const endings={
+ en:["Your money.","Under ","YOUR"," control."],
+ ru:["Ваши деньги.","Под ","ВАШИМ"," контролем."],
+ ko:["당신의 돈.","당신의 ","선택","으로 관리하세요."]
+};
+
+function apply(lang,persist=false){
+ if(!supported.includes(lang))lang="en";
+
+ document.documentElement.lang=lang;
+ document.title=titles[lang];
+
+ const meta=document.querySelector('meta[name="description"]');
+ if(meta)meta.content=descriptions[lang];
+
+ nodes.forEach(({node,original})=>{
+   node.nodeValue=D[original][lang];
+ });
+
+ if(finalHeading){
+   const [first,before,emphasis,after]=endings[lang];
+   const em=document.createElement("em");
+   em.textContent=emphasis;
+   finalHeading.replaceChildren(
+     document.createTextNode(first),
+     document.createElement("br"),
+     document.createTextNode(before),
+     em,
+     document.createTextNode(after)
+   );
+ }
+
+ document.querySelectorAll("[data-site-lang]").forEach(button=>{
+   const active=button.dataset.siteLang===lang;
+   button.classList.toggle("active",active);
+   button.setAttribute("aria-pressed",String(active));
+ });
+
+ if(persist){
+   try{localStorage.setItem(key,lang)}catch(e){}
+ }
+
+ window.dispatchEvent(new CustomEvent(
+   "babki-language-change",{detail:lang}
+ ));
+}
+
+let saved=null;
+try{saved=localStorage.getItem(key)}catch(e){}
+
+const preferred=(navigator.languages||[navigator.language])
+ .map(value=>value.toLowerCase().split("-")[0])
+ .find(value=>supported.includes(value));
+
+window.BABKISetLanguage=lang=>apply(lang,true);
+
+document.querySelectorAll("[data-site-lang]").forEach(button=>{
+ button.addEventListener("click",()=>{
+   window.BABKISetLanguage(button.dataset.siteLang);
+ });
+});
+
+apply(supported.includes(saved)?saved:(preferred||"en"));
+})();
 </script>
 
 </body>
