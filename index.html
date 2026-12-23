@@ -638,6 +638,443 @@ footer a:hover{color:var(--accent)}
 }
 </style>
 
+
+<style>
+/* BABKI-SLIDES-V1 */
+
+html.slides-ready,
+html.slides-ready body {
+    width:100%;
+    height:100%;
+    overflow:hidden;
+    overscroll-behavior:none;
+}
+
+.slides-ready body {
+    display:flex;
+    flex-direction:column;
+    height:100vh;
+    height:100dvh;
+}
+
+.slides-ready nav {
+    flex-shrink:0;
+    position:relative;
+}
+
+.slides-ready .nav-inner {
+    padding:12px 24px;
+}
+
+.babki-stage {
+    flex:1;
+    min-height:0;
+    position:relative;
+    overflow:hidden;
+    touch-action:pan-y;
+}
+
+.babki-slide {
+    position:absolute;
+    inset:0;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    opacity:0;
+    visibility:hidden;
+    pointer-events:none;
+    transform:translateX(24px) scale(.985);
+    transition:
+        opacity .48s ease,
+        transform .48s ease,
+        visibility .48s;
+    overflow:hidden;
+}
+
+.babki-slide.active {
+    opacity:1;
+    visibility:visible;
+    pointer-events:auto;
+    transform:translateX(0) scale(1);
+}
+
+.slide-fit {
+    width:min(1120px,100%);
+    flex-shrink:0;
+    padding:18px 24px;
+    transform-origin:center;
+}
+
+.slides-ready .hero {
+    min-height:0;
+    padding:12px;
+    background:none;
+}
+
+.slides-ready .hero h1 {
+    font-size:clamp(64px,14vw,150px);
+    margin:18px 0 12px;
+}
+
+.slides-ready .hero h2 {
+    font-size:clamp(23px,4vw,43px);
+    margin:12px 0 8px;
+}
+
+.slides-ready .hero p {
+    font-size:15px;
+    margin:8px auto;
+}
+
+.slides-ready .babki-support-main {
+    margin:12px 0 20px;
+}
+
+.slides-ready .store-status {
+    margin:18px 0 0;
+    padding:14px 20px;
+}
+
+.slides-ready section.content {
+    width:100%;
+    max-width:1120px;
+    padding:0;
+}
+
+.slides-ready .section-heading {
+    margin:0 auto 22px;
+}
+
+.slides-ready .section-heading h2 {
+    font-size:clamp(25px,4vw,46px);
+    margin:10px 0;
+}
+
+.slides-ready .section-heading p {
+    font-size:14px;
+    margin:8px 0;
+}
+
+.slides-ready .features {
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:10px;
+}
+
+.slides-ready .feature {
+    min-height:0;
+    padding:15px;
+    border-radius:18px;
+}
+
+.slides-ready .feature-icon {
+    width:34px;
+    height:34px;
+    font-size:19px;
+    border-radius:10px;
+}
+
+.slides-ready .feature h3 {
+    font-size:16px;
+    margin:10px 0 5px;
+}
+
+.slides-ready .feature p {
+    font-size:12px;
+    line-height:1.4;
+}
+
+.slides-ready .theme-grid {
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:12px;
+}
+
+.slides-ready .theme {
+    min-height:0;
+    padding:18px;
+    border-radius:18px;
+}
+
+.slides-ready .theme strong {
+    font-size:22px;
+    margin:10px 0;
+}
+
+.slides-ready .language-list {
+    gap:10px;
+}
+
+.slides-ready .language-list span {
+    padding:12px 18px;
+}
+
+.slides-ready .final {
+    min-height:0;
+    padding:20px 0;
+}
+
+.slides-ready .final h2 {
+    font-size:clamp(38px,7vw,85px);
+}
+
+.slides-ready footer {
+    padding:18px 0 0;
+}
+
+.slides-ready .stats {
+    padding:20px 8px;
+    margin-top:16px;
+    width:100%;
+}
+
+.slides-ready .stat strong {
+    font-size:36px;
+}
+
+.slides-ready .stat span {
+    font-size:11px;
+}
+
+.slides-ready .reveal {
+    opacity:1;
+    transform:none;
+}
+
+.slide-phone-layout {
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+}
+
+.slide-phone-layout .phone {
+    transform:none;
+}
+
+.slide-phone-layout .phone-screen {
+    padding:12px;
+}
+
+.slide-phone-layout .island {
+    margin-bottom:10px;
+    height:19px;
+}
+
+.slide-phone-layout .phone-title {
+    margin-bottom:6px;
+}
+
+.slide-phone-layout .money-card {
+    padding:10px;
+    margin:8px 0;
+}
+
+.slide-phone-layout .bars {
+    height:50px;
+}
+
+.slide-phone-layout .money {
+    font-size:24px;
+}
+
+.slide-phone-layout .money-small {
+    font-size:20px;
+}
+
+.slide-phone-layout .demo-label {
+    margin:10px 0;
+}
+
+.slide-controls {
+    flex-shrink:0;
+    padding:10px 16px
+        calc(12px + env(safe-area-inset-bottom));
+    border-top:1px solid #ffffff12;
+    background:#080e0c;
+}
+
+.slide-controls-row {
+    max-width:620px;
+    margin:auto;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:10px;
+}
+
+.slide-control-button {
+    min-width:42px;
+    height:42px;
+    border:1px solid var(--border);
+    border-radius:12px;
+    background:#14221b;
+    color:var(--accent);
+    font-size:20px;
+    cursor:pointer;
+}
+
+.slide-control-button:hover {
+    border-color:var(--accent);
+}
+
+.slide-dots {
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:3px;
+}
+
+.slide-dot {
+    border:0;
+    padding:0;
+    width:22px;
+    height:40px;
+    display:grid;
+    place-items:center;
+    background:transparent;
+    cursor:pointer;
+}
+
+.slide-dot::after {
+    content:"";
+    width:7px;
+    height:7px;
+    border-radius:10px;
+    background:#385348;
+    transition:width .3s,background .3s;
+}
+
+.slide-dot.active::after {
+    width:19px;
+    background:var(--accent);
+}
+
+.slide-progress {
+    height:2px;
+    max-width:620px;
+    margin:9px auto 0;
+    background:#ffffff12;
+    overflow:hidden;
+    border-radius:3px;
+}
+
+.slide-progress-fill {
+    height:100%;
+    width:0%;
+    background:var(--accent);
+}
+
+.slide-counter {
+    text-align:center;
+    font-size:10px;
+    color:var(--muted);
+    margin-top:7px;
+    font-variant-numeric:tabular-nums;
+}
+
+@media(max-width:600px) {
+    .slides-ready .nav-inner {
+        padding:10px 14px;
+        gap:7px;
+    }
+
+    .slide-fit {
+        padding:12px 16px;
+    }
+
+    .slides-ready .features {
+        grid-template-columns:repeat(2,minmax(0,1fr));
+        gap:7px;
+    }
+
+    .slides-ready .feature {
+        padding:10px;
+        border-radius:13px;
+    }
+
+    .slides-ready .feature h3 {
+        font-size:13px;
+        margin:6px 0 4px;
+    }
+
+    .slides-ready .feature p {
+        font-size:11px;
+    }
+
+    .slides-ready .feature-icon {
+        width:26px;
+        height:26px;
+        font-size:15px;
+    }
+
+    .slides-ready .theme {
+        padding:11px;
+        border-radius:13px;
+    }
+
+    .slides-ready .theme strong {
+        font-size:14px;
+        overflow-wrap:anywhere;
+    }
+
+    .slides-ready .theme-grid {
+        gap:8px;
+    }
+
+    .slides-ready .language-list {
+        gap:7px;
+    }
+
+    .slides-ready .language-list span {
+        font-size:13px;
+        padding:10px 12px;
+    }
+
+    .slides-ready .section-heading {
+        margin-bottom:14px;
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    .babki-slide {
+        transition:none!important;
+    }
+}
+</style>
+
+
+<style>
+/* BABKI-SLIDES-V2 */
+
+.slide-controls-row {
+    max-width:460px;
+}
+
+.slide-control-button {
+    width:48px;
+    height:48px;
+    font-size:28px;
+    border-radius:15px;
+}
+
+.slide-dots {
+    gap:5px;
+}
+
+.slide-dot {
+    width:24px;
+}
+
+.slide-counter {
+    font-size:11px;
+    letter-spacing:2px;
+    margin-top:8px;
+}
+
+.slide-controls {
+    padding-top:12px;
+}
+</style>
+
 </head>
 
 <body>
@@ -1233,6 +1670,268 @@ document.querySelectorAll("[data-site-lang]").forEach(button=>{
 });
 
 apply(supported.includes(saved)?saved:(preferred||"en"));
+})();
+</script>
+
+
+<script>
+(() => {
+
+const hero=document.querySelector(".hero");
+const phone=hero.querySelector(".phone");
+const demo=hero.querySelector(".demo-label");
+const stats=document.querySelector(".stats");
+const sections=[...document.querySelectorAll("section.content")];
+const final=document.querySelector(".final");
+const footer=document.querySelector("footer");
+const dialog=document.getElementById("babki-support-dialog");
+
+if(!phone || !demo || !stats || sections.length!==3 ||
+   !final || !footer || !dialog) return;
+
+const stage=document.createElement("main");
+stage.className="babki-stage";
+
+hero.before(stage);
+
+const slides=[];
+
+function addSlide(...elements){
+    const slide=document.createElement("div");
+    slide.className="babki-slide";
+
+    const fit=document.createElement("div");
+    fit.className="slide-fit";
+
+    elements.forEach(element=>fit.append(element));
+    slide.append(fit);
+    stage.append(slide);
+    slides.push(slide);
+}
+
+const phoneLayout=document.createElement("div");
+phoneLayout.className="slide-phone-layout";
+phoneLayout.append(phone,demo,stats);
+
+addSlide(hero);
+addSlide(phoneLayout);
+sections.forEach(section=>addSlide(section));
+addSlide(final,footer);
+
+const controls=document.createElement("div");
+controls.className="slide-controls";
+
+controls.innerHTML=`
+<div class="slide-controls-row">
+    <button type="button" class="slide-control-button"
+        id="slide-prev">‹</button>
+
+    <div class="slide-dots"></div>
+
+    <button type="button" class="slide-control-button"
+        id="slide-next">›</button>
+</div>
+<div class="slide-counter"></div>
+`;
+
+stage.after(controls);
+
+const dotsBox=controls.querySelector(".slide-dots");
+const counter=controls.querySelector(".slide-counter");
+
+
+
+const reduced=window.matchMedia(
+    "(prefers-reduced-motion: reduce)"
+);
+
+let current=0;
+let touching=false;
+
+const dots=slides.map((slide,index)=>{
+    const button=document.createElement("button");
+    button.type="button";
+    button.className="slide-dot";
+    button.onclick=()=>show(index,true);
+    dotsBox.append(button);
+    return button;
+});
+
+function localizeControls(){
+    const lang=document.documentElement.lang;
+    const labels={
+        en:["Previous slide","Next slide","Pause","Play","Slide"],
+        ru:["Предыдущий слайд","Следующий слайд","Пауза","Воспроизвести","Слайд"],
+        ko:["이전 슬라이드","다음 슬라이드","일시 정지","재생","슬라이드"]
+    }[lang] || ["Previous slide","Next slide","Pause","Play","Slide"];
+
+    controls.querySelector("#slide-prev")
+        .setAttribute("aria-label",labels[0]);
+
+    controls.querySelector("#slide-next")
+        .setAttribute("aria-label",labels[1]);
+
+
+
+    dots.forEach((dot,index)=>{
+        dot.setAttribute(
+            "aria-label",labels[4]+" "+(index+1)
+        );
+    });
+}
+
+function fitSlide(){
+    const fit=slides[current].querySelector(".slide-fit");
+
+    fit.style.transform="none";
+
+    const availableHeight=stage.clientHeight-8;
+    const availableWidth=stage.clientWidth-8;
+
+    const scale=Math.min(
+        1,
+        availableHeight/Math.max(1,fit.scrollHeight),
+        availableWidth/Math.max(1,fit.scrollWidth)
+    );
+
+    fit.style.transform=
+        "scale("+Math.max(.05,scale)+")";
+}
+
+function show(index,manual=false){
+    current=(index+slides.length)%slides.length;
+
+    slides.forEach((slide,i)=>{
+        const active=i===current;
+
+        slide.classList.toggle("active",active);
+        slide.inert=!active;
+        slide.setAttribute("aria-hidden",String(!active));
+    });
+
+    dots.forEach((dot,i)=>{
+        dot.classList.toggle("active",i===current);
+        dot.setAttribute("aria-current",
+            i===current?"true":"false");
+    });
+
+    counter.textContent=
+        String(current+1).padStart(2,"0")+
+        " / "+
+        String(slides.length).padStart(2,"0");
+
+
+
+    requestAnimationFrame(fitSlide);
+}
+
+
+
+controls.querySelector("#slide-prev")
+    .onclick=()=>show(current-1,true);
+
+controls.querySelector("#slide-next")
+    .onclick=()=>show(current+1,true);
+
+
+
+
+document.addEventListener("keydown",event=>{
+    if(dialog.open)return;
+
+    if(event.target.closest(
+        "input,textarea,select,[contenteditable]"
+    ))return;
+
+    if(event.key==="ArrowRight" ||
+       event.key==="ArrowDown"){
+        event.preventDefault();
+        show(current+1,true);
+    }
+
+    if(event.key==="ArrowLeft" ||
+       event.key==="ArrowUp"){
+        event.preventDefault();
+        show(current-1,true);
+    }
+});
+
+let touchX=0;
+let touchY=0;
+
+stage.addEventListener("touchstart",event=>{
+    if(event.touches.length!==1)return;
+    touching=true;
+    touchX=event.touches[0].clientX;
+    touchY=event.touches[0].clientY;
+},{passive:true});
+
+stage.addEventListener("touchend",event=>{
+    touching=false;
+
+    const touch=event.changedTouches[0];
+    if(!touch)return;
+
+    const dx=touch.clientX-touchX;
+    const dy=touch.clientY-touchY;
+
+    if(Math.abs(dx)>45 &&
+       Math.abs(dx)>Math.abs(dy)){
+        show(current+(dx<0?1:-1),true);
+    }else if(Math.abs(dy)>60 &&
+             Math.abs(dy)>Math.abs(dx)){
+        show(current+(dy<0?1:-1),true);
+    }
+},{passive:true});
+
+stage.addEventListener("touchcancel",()=>{
+    touching=false;
+});
+
+let wheelLock=0;
+
+stage.addEventListener("wheel",event=>{
+    if(event.ctrlKey || dialog.open)return;
+    if(Math.abs(event.deltaY)<20)return;
+
+    event.preventDefault();
+
+    const now=performance.now();
+    if(now<wheelLock)return;
+
+    wheelLock=now+850;
+
+    show(current+(event.deltaY>0?1:-1),true);
+},{passive:false});
+
+document.querySelector('a[href="#features"]')
+    ?.addEventListener("click",event=>{
+        event.preventDefault();
+        show(2,true);
+    });
+
+window.addEventListener("babki-language-change",()=>{
+    localizeControls();
+    requestAnimationFrame(fitSlide);
+});
+
+window.addEventListener("resize",fitSlide);
+
+if(window.visualViewport){
+    window.visualViewport.addEventListener(
+        "resize",fitSlide
+    );
+}
+
+if(document.fonts){
+    document.fonts.ready.then(fitSlide);
+}
+
+document.documentElement.classList.add("slides-ready");
+
+show(location.hash==="#features"?2:0);
+localizeControls();
+
 })();
 </script>
 
